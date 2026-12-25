@@ -125,4 +125,4 @@ Known Tulpa 3.5.0 issues the course works around (worth fixing upstream):
 
 ## License
 
-[Business Source License 1.1](LICENSE), HermiTech LLC, like Tulpa itself.
+[Business Source License 1.1](LICENSE), HermiTech Holdings LLC, like Tulpa itself.
