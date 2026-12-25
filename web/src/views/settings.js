@@ -31,7 +31,7 @@ export async function render() {
     <section class="card set-group about">
       <h3>About</h3>
       <p><b>TulpaTutor</b> runs the real Tulpa runtime <b class="ver">…</b> compiled to WebAssembly, on the web, Android and iOS.
-      Tulpa and TulpaTutor are made by HermiTech LLC and licensed under the Business Source License 1.1.</p>
+      Tulpa and TulpaTutor are made by HermiTech Holdings LLC and licensed under the Business Source License 1.1.</p>
       <p class="muted">Language source: <a href="https://github.com/LoQiseaking69/Tulpa" target="_blank" rel="noopener">github.com/LoQiseaking69/Tulpa</a></p>
     </section>
   </div>`);
